@@ -20,8 +20,8 @@ OpenStreetMap, USGS, your own collected data].
 - OpenStreetMap tiles
  
 ## Live Deployments
-- **GitHub Pages:** https://YOUR_USERNAME.github.io/WebGIS-Final/
-- **Netlify:** https://your-site-name.netlify.app/
+- **GitHub Pages:** https://rjm-sura.github.io/WebGIS-Fina/
+- **Netlify:** https://mellow-lebkuchen-724c64.netlify.app/
  
 ## Project Files
 - `index.html` — complete web map (HTML + CSS + JavaScript)
